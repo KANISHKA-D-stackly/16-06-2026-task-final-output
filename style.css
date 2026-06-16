@@ -1,0 +1,631 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+
+body{
+    background:#f4f7fb;
+    color:#222;
+}
+
+
+/* ================= HEADER ================= */
+
+
+header{
+
+    height:80px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:0 8%;
+
+    background:#1b263b;
+
+}
+
+
+
+/* ================= LOGO ================= */
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon{
+    font-size: 42px;
+}
+
+.logo h2{
+    font-size: 28px;
+    color: white;
+    font-weight: bold;
+}
+
+.logo span{
+    color: #ffb703;
+}
+
+
+
+/* NAVIGATION */
+
+
+nav{
+
+    display:flex;
+    gap:30px;
+
+}
+
+
+nav a{
+
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+
+    transition:0.3s;
+
+}
+
+
+nav a:hover{
+
+    color:#ffb703;
+
+    transform:translateY(-4px);
+
+}
+
+
+
+/* HEADER BUTTON */
+
+
+.btn{
+
+    background:#ffb703;
+
+    color:white;
+
+    padding:12px 25px;
+
+    border:none;
+
+    border-radius:25px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+
+.btn:hover{
+
+    background:white;
+
+    color:#1b263b;
+
+    transform:scale(1.1);
+
+}
+
+
+
+
+
+/* ================= BANNER ================= */
+
+
+
+.banner{
+
+    height:550px;
+
+
+    background-image:url("https://png.pngtree.com/thumb_back/fh260/background/20250410/pngtree-small-house-model-in-hand-for-real-estate-marketing-image_17179808.jpg");
+
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    position:relative;
+
+    color:white;
+
+}
+
+
+
+
+/* image overlay */
+
+
+.banner::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+
+    background:rgba(0,0,0,0.45);
+
+}
+
+
+
+.banner-content{
+
+    position:relative;
+
+    z-index:1;
+
+}
+
+
+
+.banner h1{
+
+    font-size:55px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.banner p{
+
+    font-size:20px;
+
+    width:650px;
+
+    line-height:1.6;
+
+    margin-bottom:30px;
+
+}
+
+
+
+
+
+.search{
+
+
+    background:#e63946;
+
+    color:white;
+
+
+    padding:15px 35px;
+
+
+    border:none;
+
+    border-radius:30px;
+
+
+    cursor:pointer;
+
+
+    transition:0.3s;
+
+
+}
+
+
+
+.search:hover{
+
+
+    background:#ffb703;
+
+
+    transform:scale(1.1);
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ================= CARDS ================= */
+
+.cards{
+
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+    padding:70px 8%;
+
+}
+
+.card{
+
+    width:280px;
+    height:320px;
+
+    border-radius:15px;
+
+    position:relative;
+    overflow:hidden;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+
+    padding:25px;
+
+    color:white;
+
+    background-size:cover;
+    background-position:center;
+
+    cursor:pointer;
+
+    transition:0.4s;
+
+}
+
+.card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,0.45);
+
+}
+
+.card h2,
+.card p{
+
+    position:relative;
+    z-index:1;
+
+}
+
+.card h2{
+
+    margin-bottom:12px;
+    font-size:28px;
+
+}
+
+.card p{
+
+    line-height:1.6;
+
+}
+
+.card:hover{
+
+    transform:translateY(-12px) scale(1.03);
+
+}
+
+
+/* Apartment */
+.apartment{
+    background-image:url("https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=1200");
+}
+
+/* Villa */
+.villa{
+    background-image:url("https://images.unsplash.com/photo-1613977257363-707ba9348227?w=1200");
+}
+
+/* Independent House */
+.house{
+    background-image:url("https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1200");
+}
+
+/* Farm House */
+.farmhouse{
+    background-image:url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200");
+}
+
+
+
+
+
+
+/* ================= FOOTER ================= */
+
+
+
+footer{
+
+
+    background:#1b263b;
+
+
+    color:white;
+
+
+    display:flex;
+
+
+    justify-content:space-around;
+
+
+    padding:50px;
+
+
+}
+
+
+
+
+footer h2,
+footer h3{
+
+
+    color:#ffb703;
+
+    margin-bottom:15px;
+
+}
+
+
+
+footer p{
+
+
+    margin:8px 0;
+
+}
+
+
+
+
+
+
+/* ================= RESPONSIVE ================= */
+
+
+
+@media(max-width:768px){
+
+
+header{
+
+    flex-direction:column;
+
+    height:auto;
+
+    padding:25px;
+
+    gap:20px;
+
+}
+
+
+
+nav{
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+}
+
+
+
+.banner h1{
+
+    font-size:35px;
+
+}
+
+
+
+.banner p{
+
+    width:90%;
+
+}
+
+
+
+.cards{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+
+
+footer{
+
+    flex-direction:column;
+
+    gap:30px;
+
+    text-align:center;
+
+}
+
+
+}
+
+@media (max-width:1024px){
+
+    header{
+        padding:0 5%;
+    }
+
+    .logo-icon{
+        font-size:36px;
+    }
+
+    .logo h2{
+        font-size:24px;
+    }
+
+    nav{
+        gap:20px;
+    }
+
+    .banner h1{
+        font-size:48px;
+    }
+
+    .banner p{
+        width:80%;
+    }
+
+}
+
+@media (max-width:768px){
+
+    header{
+        flex-direction:column;
+        height:auto;
+        padding:20px;
+        gap:20px;
+    }
+
+    .logo{
+        justify-content:center;
+    }
+
+    .logo-icon{
+        font-size:32px;
+    }
+
+    .logo h2{
+        font-size:22px;
+    }
+
+    nav{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+    }
+
+    .banner h1{
+        font-size:36px;
+    }
+
+    .banner p{
+        width:90%;
+        font-size:18px;
+    }
+
+    .cards{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.card{
+
+    width:90%;
+
+    max-width:350px;
+
+}
+
+    footer{
+        flex-direction:column;
+        text-align:center;
+        gap:30px;
+    }
+
+}
+
+@media (max-width:480px){
+
+    .logo-icon{
+        font-size:28px;
+    }
+
+    .logo h2{
+        font-size:20px;
+    }
+
+    nav{
+        gap:10px;
+    }
+
+    nav a{
+        font-size:14px;
+    }
+
+    .btn{
+        padding:10px 18px;
+        font-size:14px;
+    }
+
+    .banner{
+        height:450px;
+    }
+
+    .banner h1{
+        font-size:28px;
+    }
+
+    .banner p{
+        width:95%;
+        font-size:16px;
+    }
+
+    .search{
+        padding:12px 25px;
+        font-size:15px;
+    }
+
+    .card{
+        width:90%;
+    }
+
+    footer{
+        padding:30px 20px;
+    }
+
+}
